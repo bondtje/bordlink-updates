@@ -1,0 +1,97 @@
+# BordLink: installatie en updates
+
+BordLink toont het scherm en het geluid van een Windows-laptop op een Android-smartboard, zonder kabel. Wie het bord aanraakt, bedient de laptop. De app is gemaakt voor leerkrachten: bord kiezen, één keer een code typen en delen.
+
+**Deze opslagplaats bevat enkel de installatiebestanden.** BordLink op de laptop en op het bord kijkt hier of er een nieuwe versie is. De broncode staat hier niet.
+
+> Verwijder of hernoem deze opslagplaats niet, en maak ze niet privé. Dan vinden geïnstalleerde apps geen updates meer.
+
+## Downloaden
+Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-updates/releases/latest).
+
+| Bestand | Waarvoor |
+|---|---|
+| `BordLink-laptop-x.y.z.exe` | Laptop met Windows 10 of 11 |
+| `BordLink-bord-x.y.z.apk` | Smartboard met Android 6 of hoger |
+| `latest.yml`, `.blockmap`, `bord.json` | Nodig voor de updatecontrole, niet zelf downloaden |
+
+## Installeren
+**Laptop:** open het `.exe`-bestand. Je hebt beheerdersrechten nodig. Windows kan waarschuwen voor een onbekende uitgever, omdat het bestand geen betaald certificaat heeft. Ga enkel verder als je het bestand van deze pagina hebt.
+
+**Bord:** open het `.apk`-bestand op het bord, via de browser of een USB-stick. Android vraagt de eerste keer toestemming om apps uit deze bron te installeren.
+
+## Gebruiken
+**1. Open BordLink op het bord.** Er verschijnt een code van 6 cijfers. Geef het bord één keer een naam met **Naam wijzigen**, bijvoorbeeld het lokaal.
+
+<img src="beelden/bord-wachten.jpg" width="640" alt="Wachtscherm op het bord met de naam Lokaal 12 en een code van 6 cijfers">
+
+**2. Open BordLink op de laptop en kies het bord.** Het bord dat je het laatst gebruikte, krijgt een grote gele knop. Het geluid speelt standaard op het bord.
+
+<img src="beelden/laptop-kiezen.jpg" width="420" alt="Startscherm op de laptop met de lijst van borden, de geluidskeuze en de schermkeuze">
+
+**3. Typ de code die op het bord staat.** Laat je **Dit bord onthouden** aangevinkt, dan is er de volgende keer geen code nodig.
+
+<img src="beelden/laptop-code.jpg" width="420" alt="Scherm op de laptop om de code van het bord te typen">
+
+**4. Je scherm staat op het bord.** Het venster van BordLink wordt vanzelf klein. Wie het bord aanraakt, bedient de laptop. Onderaan het bord staan **Menu** en **Stoppen met delen**.
+
+<img src="beelden/bord-delen.jpg" width="640" alt="Een les op het bord, met onderaan de knoppen Menu en Stoppen met delen">
+
+**5. Pauzeren, geluid wijzigen of stoppen** doe je op de laptop. Openen kan via het icoon naast de klok. Tijdens een pauze blijft het laatste beeld op het bord staan, zodat je ongezien iets kan opzoeken.
+
+<img src="beelden/laptop-delen.jpg" width="420" alt="Scherm op de laptop tijdens het delen, met Pauzeren, Stoppen met delen en de geluidskeuze">
+
+### Meerdere borden tegelijk
+Handig in een grote zaal. Kies **Met meerdere borden tegelijk delen**, vink de borden aan en klik op **Delen met ... borden**.
+
+<img src="beelden/laptop-meerdere.jpg" width="420" alt="Twee borden aangevinkt, met de knop Delen met 2 borden">
+
+### Een bord zonder de app
+Kan je op een bord geen app installeren, gebruik dan de browser van het bord. Kies op de laptop **Staat je bord er niet bij?** en daarna **Mijn bord heeft geen BordLink-app**. Typ het adres en de code op het bord.
+
+<img src="beelden/laptop-browser.jpg" width="420" alt="Adres en code om op het bord in de browser te typen">
+
+Deze weg is minder goed beveiligd dan de app: de pagina en de code gaan onversleuteld over het netwerk. Gebruik ze enkel op een netwerk dat je vertrouwt.
+
+## Als iets niet lukt
+| Probleem | Wat te doen |
+|---|---|
+| Het bord staat niet in de lijst | Open BordLink op het bord en klik op **Vernieuwen**. Lukt het niet, kies **Staat je bord er niet bij?** en typ het adres dat op het bord staat |
+| Verbinden lukt niet | Laptop en bord moeten elkaar op het netwerk kunnen bereiken. Op gastwifi of met client isolation gaat dat niet |
+| Het beeld hapert | Kies een lagere resolutie. BordLink stelt dat zelf voor als de laptop niet kan volgen |
+| Geen geluid op het bord | Kijk bij **Geluid** of **Op het bord** gekozen is, en of het volume van het bord aan staat |
+| Een video blijft zwart | Die video is beveiligd tegen opnemen, zoals bij Netflix. Kies **Beveiligde video of website tonen** om de website op het bord zelf te openen |
+
+## Voor de netwerkbeheerder
+| Van | Naar | Poort |
+|---|---|---|
+| Laptop | Bord | UDP 47800 (zoeken), TCP 47800 (koppelen) |
+| Laptop, UDP 47820 tot 47839 | Bord, wisselende UDP-poort | Beeld, geluid en touch, in beide richtingen |
+| Bord zonder app | Laptop | TCP 8080 (of 8088, 8181) |
+
+Staan laptops en borden in een verschillend VLAN, dan werkt automatisch zoeken meestal niet. Verbinden via het adres kan wel, als de firewall het verkeer toelaat.
+
+## Updates
+De apps kijken bij het starten en daarna om de zes uur. Een nieuwe versie staat klein onderaan het startscherm, nooit tijdens het delen.
+
+| Toestel | Bijwerken |
+|---|---|
+| Laptop | **Bijwerken** en daarna **Installeren** (beheerdersrechten nodig) |
+| Laptop beheerd met Intune | Via Intune, met `/S /beheerd`. De app toont dan geen melding |
+| Bord | **Bijwerken** en daarna bevestigen in Android |
+
+De controle zit in de laptop-app vanaf 0.5.0 en in de bord-app vanaf 0.4.0. Oudere versies werk je één keer zelf bij.
+
+## Privacy
+Beeld, geluid en touch gaan versleuteld en rechtstreeks van de laptop naar het bord. Er is geen cloudserver. Voor de updatecontrole maken de apps verbinding met GitHub.
+
+## Voor de beheerder: een nieuwe versie uitbrengen
+1. Verhoog het versienummer en bouw de apps in het privéproject van BordLink. De volledige stappen staan in de README daar, onder **Updates**.
+2. Zet **alle vijf** bestanden in één nieuwe release, ook als maar één app wijzigde. De apps kijken enkel naar de nieuwste release.
+3. Zet de release pas online als alle bestanden erin staan.
+4. Zet hier nooit broncode, sleutels of wachtwoorden.
+
+De bord-app moet altijd met dezelfde sleutel ondertekend zijn. Anders weigert Android de update.
+
+---
+Ontwikkeld door Jurgen De Bondt
