@@ -33,9 +33,9 @@ Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-update
 
 <img src="beelden/laptop-code.jpg" width="420" alt="Scherm op de laptop om de code van het bord te typen">
 
-**4. Je scherm staat op het bord.** Het venster van BordLink wordt vanzelf klein. Wie het bord aanraakt, bedient de laptop. Onderaan het bord staan **Menu** en **Stoppen met delen**.
+**4. Je scherm staat op het bord.** Het venster van BordLink wordt vanzelf klein. Wie het bord aanraakt, bedient de laptop. Linksboven op het bord staat een groene menuknop met drie streepjes. Tik erop om **Stoppen met delen** te zien.
 
-<img src="beelden/bord-delen.jpg" width="640" alt="Een les op het bord, met onderaan de knoppen Menu en Stoppen met delen">
+<img src="beelden/bord-delen.jpg" width="640" alt="Een les op het bord, met links de groene menuknop en Stoppen met delen">
 
 **5. Pauzeren, geluid wijzigen of stoppen** doe je op de laptop. Openen kan via het icoon naast de klok. Tijdens een pauze blijft het laatste beeld op het bord staan, zodat je ongezien iets kan opzoeken.
 
