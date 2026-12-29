@@ -1,6 +1,6 @@
 # BordLink: installatie en updates
 
-BordLink toont het scherm en het geluid van een Windows-laptop op een Android-smartboard, zonder kabel. Wie het bord aanraakt, bedient de laptop. De app is gemaakt voor leerkrachten: bord kiezen, één keer een code typen en delen.
+BordLink toont het scherm en het geluid van een Windows-laptop of Chromebook op een Android-smartboard, zonder kabel. Wie het bord aanraakt, bedient de laptop (niet bij een Chromebook). De app is gemaakt voor leerkrachten: bord kiezen, één keer een code typen en delen.
 
 **Deze opslagplaats bevat enkel de installatiebestanden.** BordLink op de laptop en op het bord kijkt hier of er een nieuwe versie is. De broncode staat hier niet.
 
@@ -14,6 +14,8 @@ Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-update
 | `BordLink-laptop-x.y.z.exe` | Laptop met Windows 10 of 11 |
 | `BordLink-laptop-x.y.z.msi` | Dezelfde laptop-app, voor uitrol via Intune |
 | `BordLink-bord-x.y.z.apk` | Smartboard met Android 6 of hoger |
+| `Bordlink-chromebook-x.y.z.apk` | Android-tablet of gsm (prototype), **niet** voor een Chromebook |
+| Map `chromebook` | Extensie voor Chromebooks (prototype). Zie **Chromebooks** |
 | `latest.yml`, `.blockmap`, `bord.json` | Nodig voor de updatecontrole, niet zelf downloaden |
 
 ## Installeren
@@ -54,6 +56,17 @@ Kan je op een bord geen app installeren, gebruik dan de browser van het bord. Ki
 
 Deze weg is minder goed beveiligd dan de app: de pagina en de code gaan onversleuteld over het netwerk. Gebruik ze enkel op een netwerk dat je vertrouwt.
 
+## Chromebooks
+Voor Chromebooks is er een Chrome-extensie (prototype). Ze toont het volledige scherm met geluid. Het bord heeft bord-app 0.7.0 of nieuwer nodig. Bedienen vanaf het bord en delen met een bord zonder app kan niet.
+
+**Uitrollen (beheerder):** ga in admin.google.com naar **Apparaten > Chrome > Apps en extensies > Gebruikers en browsers**. Kies een groep, klik op de knop met het Chrome-logo en kies **Vanaf een aangepaste URL**.
+- ID: `fncnabnenadelpkpgcljgpiikacnbbac`
+- URL: `https://raw.githubusercontent.com/bondtje/bordlink-updates/main/chromebook/update.xml`
+
+Zet het beleid op **Afgedwongen installeren**. Nieuwe versies komen vanzelf.
+
+**Gebruiken:** klik op het icoon van BordLink, kies het bord en typ de code. Kies daarna **Volledig scherm** en zet in dat venster het geluid aan.
+
 ## Als iets niet lukt
 | Probleem | Wat te doen |
 |---|---|
@@ -67,6 +80,7 @@ Deze weg is minder goed beveiligd dan de app: de pagina en de code gaan onversle
 | Van | Naar | Poort |
 |---|---|---|
 | Laptop | Bord | UDP 47800 (zoeken), TCP 47800 (koppelen) |
+| Chromebook met extensie | Bord | TCP 47801 (zoeken en koppelen) |
 | Laptop, UDP 47820 tot 47839 | Bord, wisselende UDP-poort | Beeld, geluid en touch, in beide richtingen |
 | Bord zonder app | Laptop | TCP 8080 (of 8088, 8181) |
 
@@ -98,7 +112,7 @@ Beeld, geluid en touch gaan versleuteld en rechtstreeks van de laptop naar het b
 
 ## Voor de beheerder: een nieuwe versie uitbrengen
 1. Verhoog het versienummer en bouw de apps in het privéproject van BordLink. De volledige stappen staan in de README daar, onder **Updates**.
-2. Zet **alle zes** bestanden in één nieuwe release, ook als maar één app wijzigde. De apps kijken enkel naar de nieuwste release.
+2. Zet **alle zeven** bestanden in één nieuwe release, ook als maar één app wijzigde. De apps kijken enkel naar de nieuwste release.
 3. Zet de release pas online als alle bestanden erin staan.
 4. Zet hier nooit broncode, sleutels of wachtwoorden.
 
