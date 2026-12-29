@@ -7,7 +7,7 @@ BordLink toont het scherm en het geluid van een Windows-laptop of Chromebook op 
 > Verwijder of hernoem deze opslagplaats niet, en maak ze niet privé. Dan vinden geïnstalleerde apps geen updates meer.
 
 ## Downloaden
-Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-updates/releases/latest).
+Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-updates/releases/latest). Wat er per versie veranderde, lees je in de [changelog](CHANGELOG.md).
 
 | Bestand | Waarvoor |
 |---|---|
@@ -66,6 +66,12 @@ Voor Chromebooks is er een Chrome-extensie. Ze toont het volledige scherm met ge
 Zet het beleid op **Afgedwongen installeren**. Nieuwe versies komen vanzelf.
 
 **Gebruiken:** klik op het icoon van BordLink, kies het bord en typ de code. Kies daarna **Volledig scherm** en zet in dat venster het geluid aan.
+
+<img src="beelden/chromebook-kiezen.jpg" width="420" alt="Startscherm van de extensie met de borden in de buurt">
+
+**Geluid wisselen:** het geluid speelt standaard op het bord en de Chromebook is dan zelf stil. Kies tijdens het delen **Op deze Chromebook** om het daar te horen. Ga je terug naar **Op het bord**, dan vraagt Chrome opnieuw je scherm: kies weer **Volledig scherm** en zet het geluid aan. Het bord blijft verbonden.
+
+<img src="beelden/chromebook-delen.jpg" width="420" alt="De extensie tijdens het delen, met Pauzeren, Stoppen en de geluidskeuze">
 
 ## Als iets niet lukt
 | Probleem | Wat te doen |
