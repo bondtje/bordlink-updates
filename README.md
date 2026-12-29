@@ -14,7 +14,7 @@ Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-update
 | `BordLink-laptop-x.y.z.exe` | Laptop met Windows 10 of 11 |
 | `BordLink-laptop-x.y.z.msi` | Dezelfde laptop-app, voor uitrol via Intune |
 | `BordLink-bord-x.y.z.apk` | Smartboard met Android 6 of hoger |
-| `Bordlink-chromebook-x.y.z.apk` | Android-tablet of gsm (prototype), **niet** voor een Chromebook |
+| `Bordlink-android-x.y.z.apk` | Android-tablet of gsm (prototype), **niet** voor een Chromebook |
 | Map `chromebook` | Extensie voor Chromebooks (prototype). Zie **Chromebooks** |
 | `latest.yml`, `.blockmap`, `bord.json` | Nodig voor de updatecontrole, niet zelf downloaden |
 
