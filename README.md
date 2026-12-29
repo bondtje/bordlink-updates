@@ -12,6 +12,7 @@ Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-update
 | Bestand | Waarvoor |
 |---|---|
 | `BordLink-laptop-x.y.z.exe` | Laptop met Windows 10 of 11 |
+| `BordLink-laptop-x.y.z.msi` | Dezelfde laptop-app, voor uitrol via Intune |
 | `BordLink-bord-x.y.z.apk` | Smartboard met Android 6 of hoger |
 | `latest.yml`, `.blockmap`, `bord.json` | Nodig voor de updatecontrole, niet zelf downloaden |
 
@@ -77,17 +78,27 @@ De apps kijken bij het starten en daarna om de zes uur. Een nieuwe versie staat 
 | Toestel | Bijwerken |
 |---|---|
 | Laptop | **Bijwerken** en daarna **Installeren** (beheerdersrechten nodig) |
-| Laptop beheerd met Intune | Via Intune, met `/S /beheerd`. De app toont dan geen melding |
+| Laptop beheerd met Intune (MSI) | De beheerder zet de nieuwe MSI in Intune. De app toont geen melding |
 | Bord | **Bijwerken** en daarna bevestigen in Android |
 
 De controle zit in de laptop-app vanaf 0.5.0 en in de bord-app vanaf 0.4.0. Oudere versies werk je één keer zelf bij.
+
+## Uitrollen met Intune
+Gebruik het `.msi`-bestand. Voeg het in Intune toe als **Line-of-business-app** voor Windows. Extra opdrachtregelopties zijn niet nodig.
+
+- **Nieuwe versie:** vervang de MSI bij dezelfde app. De oude versie wordt automatisch vervangen. Wil je een bericht bij een nieuwe release, kies dan bovenaan deze pagina **Watch**, **Custom** en **Releases**.
+- **Staat BordLink open**, dan stopt de installatie met code **1603** en wijzigt er niets. Zo wordt een les niet onderbroken.
+- **Stond de `.exe`-versie al op de laptop**, dan wordt die eerst verwijderd. De instellingen blijven staan.
+- Installeer de `.exe` niet over de MSI heen.
+
+Begin met een kleine groep laptops. De MSI is getest op een gewone Windows 11-pc, nog niet via Intune zelf.
 
 ## Privacy
 Beeld, geluid en touch gaan versleuteld en rechtstreeks van de laptop naar het bord. Er is geen cloudserver. Voor de updatecontrole maken de apps verbinding met GitHub.
 
 ## Voor de beheerder: een nieuwe versie uitbrengen
 1. Verhoog het versienummer en bouw de apps in het privéproject van BordLink. De volledige stappen staan in de README daar, onder **Updates**.
-2. Zet **alle vijf** bestanden in één nieuwe release, ook als maar één app wijzigde. De apps kijken enkel naar de nieuwste release.
+2. Zet **alle zes** bestanden in één nieuwe release, ook als maar één app wijzigde. De apps kijken enkel naar de nieuwste release.
 3. Zet de release pas online als alle bestanden erin staan.
 4. Zet hier nooit broncode, sleutels of wachtwoorden.
 
