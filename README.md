@@ -15,7 +15,7 @@ Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-update
 | `BordLink-laptop-x.y.z.msi` | Dezelfde laptop-app, voor uitrol via Intune |
 | `BordLink-bord-x.y.z.apk` | Smartboard met Android 6 of hoger |
 | `Bordlink-android-x.y.z.apk` | Android-tablet of gsm (prototype), **niet** voor een Chromebook |
-| Map `chromebook` | Extensie voor Chromebooks (prototype). Zie **Chromebooks** |
+| Map `chromebook` | Extensie voor Chromebooks. Zie **Chromebooks** |
 | `latest.yml`, `.blockmap`, `bord.json` | Nodig voor de updatecontrole, niet zelf downloaden |
 
 ## Installeren
@@ -57,7 +57,7 @@ Kan je op een bord geen app installeren, gebruik dan de browser van het bord. Ki
 Deze weg is minder goed beveiligd dan de app: de pagina en de code gaan onversleuteld over het netwerk. Gebruik ze enkel op een netwerk dat je vertrouwt.
 
 ## Chromebooks
-Voor Chromebooks is er een Chrome-extensie (prototype). Ze toont het volledige scherm met geluid. Het bord heeft bord-app 0.7.0 of nieuwer nodig. Bedienen vanaf het bord en delen met een bord zonder app kan niet.
+Voor Chromebooks is er een Chrome-extensie. Ze toont het volledige scherm met geluid. Het bord heeft bord-app 0.7.0 of nieuwer nodig. Bedienen vanaf het bord en delen met een bord zonder app kan niet.
 
 **Uitrollen (beheerder):** ga in admin.google.com naar **Apparaten > Chrome > Apps en extensies > Gebruikers en browsers**. Kies een groep, klik op de knop met het Chrome-logo en kies **Vanaf een aangepaste URL**.
 - ID: `fncnabnenadelpkpgcljgpiikacnbbac`
