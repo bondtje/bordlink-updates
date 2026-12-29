@@ -4,6 +4,21 @@ Alle versies van BordLink, met de nieuwste bovenaan. Vanaf v0.7.0 volgen de apps
 
 Vanaf v0.5.0 staan de releases op [GitHub](https://github.com/bondtje/bordlink-updates/releases). De eerdere versies zijn niet als release uitgebracht.
 
+## v0.7.1 (29 december 2026)
+Laptop 0.7.1, bord 0.7.1, Chromebook 0.7.1, Android 0.7.0 (ongewijzigd)
+
+**Laptop en Chromebook**
+- Een onthouden bord dat niet antwoordt, staat als **Offline** onderaan de lijst en is niet te kiezen. Vroeger verdween het op de laptop uit de lijst, en op de Chromebook leek het alsof het nog aan stond.
+- Komt het bord terug, dan is het vanzelf weer te kiezen.
+
+**Chromebook**
+- **Beveiligde video of website tonen**, zoals op de laptop: plak een link en het bord speelt de pagina zelf af.
+- Zoeken in grote schoolnetwerken: de extensie zoekt nu in 1022 adressen (/22) in plaats van 254, en vraagt gevonden borden welke andere borden er zijn. Zo komen ook borden in een /16 in de lijst.
+- Beheerders kunnen in admin.google.com adressen of netwerken van borden opgeven, ook in een ander VLAN.
+
+**Bord**
+- Noemt aan de Chrome-extensie de andere borden in het netwerk. Werk dus ook de bord-app bij.
+
 ## v0.7.0 (29 december 2026)
 Laptop 0.7.0, bord 0.7.0, Chromebook 0.7.0
 
