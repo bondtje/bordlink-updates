@@ -65,11 +65,19 @@ Voor Chromebooks is er een Chrome-extensie. Ze toont het volledige scherm met ge
 
 Zet het beleid op **Afgedwongen installeren**. Nieuwe versies komen vanzelf.
 
+**Groot netwerk of borden in een ander VLAN:** de extensie zoekt zelf in de 1022 adressen rond de Chromebook (/22), en elk gevonden bord noemt de andere borden in zijn netwerk. Is je netwerk groter, of zitten de borden in een ander VLAN, zet dan bij de extensie onder **Beleid voor extensies** het adres van enkele borden, of hun netwerk (/20 of kleiner):
+
+```json
+{ "borden": { "Value": ["10.5.12.0/24", "10.6.0.15"] } }
+```
+
 **Gebruiken:** klik op het icoon van BordLink, kies het bord en typ de code. Kies daarna **Volledig scherm** en zet in dat venster het geluid aan.
 
 <img src="beelden/chromebook-kiezen.jpg" width="420" alt="Startscherm van de extensie met de borden in de buurt">
 
 **Geluid wisselen:** het geluid speelt standaard op het bord en de Chromebook is dan zelf stil. Kies tijdens het delen **Op deze Chromebook** om het daar te horen. Ga je terug naar **Op het bord**, dan vraagt Chrome opnieuw je scherm: kies weer **Volledig scherm** en zet het geluid aan. Het bord blijft verbonden.
+
+**Beveiligde video of website:** kies tijdens het delen **Beveiligde video of website tonen**, plak de link en klik op **Open op het bord**. Het bord speelt de pagina zelf af.
 
 <img src="beelden/chromebook-delen.jpg" width="420" alt="De extensie tijdens het delen, met Pauzeren, Stoppen en de geluidskeuze">
 
@@ -77,6 +85,7 @@ Zet het beleid op **Afgedwongen installeren**. Nieuwe versies komen vanzelf.
 | Probleem | Wat te doen |
 |---|---|
 | Het bord staat niet in de lijst | Open BordLink op het bord en klik op **Vernieuwen**. Lukt het niet, kies **Staat je bord er niet bij?** en typ het adres dat op het bord staat |
+| Bij het bord staat **Offline** | Het bord staat uit of BordLink is er niet open. Zodra het bord antwoordt, kan je het weer kiezen |
 | Verbinden lukt niet | Laptop en bord moeten elkaar op het netwerk kunnen bereiken. Op gastwifi of met client isolation gaat dat niet |
 | Het beeld hapert | Kies een lagere resolutie. BordLink stelt dat zelf voor als de laptop niet kan volgen |
 | Geen geluid op het bord | Kijk bij **Geluid** of **Op het bord** gekozen is, en of het volume van het bord aan staat |
