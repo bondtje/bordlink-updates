@@ -4,6 +4,12 @@ Alle versies van BordLink, met de nieuwste bovenaan. Vanaf v0.7.0 volgen de apps
 
 Vanaf v0.5.0 staan de releases op [GitHub](https://github.com/bondtje/bordlink-updates/releases). De eerdere versies zijn niet als release uitgebracht.
 
+## v0.7.2 (29 december 2026)
+Laptop 0.7.2, Chromebook 0.7.2, bord 0.7.1 en Android 0.7.0 (ongewijzigd)
+
+**Laptop en Chromebook**
+- **Wat is er nieuw?** opent bovenaan, bij de nieuwste versie. Vroeger sprong het venster naar de oudste versie. De knop **Sluiten** blijft altijd in beeld.
+
 ## v0.7.1 (29 december 2026)
 Laptop 0.7.1, bord 0.7.1, Chromebook 0.7.1, Android 0.7.0 (ongewijzigd)
 
