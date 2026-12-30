@@ -4,6 +4,18 @@ Alle versies van BordLink, met de nieuwste bovenaan. Vanaf v0.7.0 volgen de apps
 
 Vanaf v0.5.0 staan de releases op [GitHub](https://github.com/bondtje/bordlink-updates/releases). De eerdere versies zijn niet als release uitgebracht.
 
+## v0.7.3 (30 december 2026)
+Laptop 0.7.3, bord 0.7.3, Chromebook 0.7.3, Android 0.7.3
+
+**Laptop en Chromebook**
+- Korte handleiding in de app: klik bovenaan op **Handleiding**. Ze is ook tijdens het delen te openen.
+
+**Alle apps**
+- Onderaan staat **Testversie, voorlopig gratis**, met een verwijzing naar de [gebruiksvoorwaarden](GEBRUIKSVOORWAARDEN.md). Er zijn geen beperkingen. Op het bord staat de regel enkel op het wachtscherm.
+
+**Bord**
+- Het icoon zit nu ook als gewone afbeelding in de app, voor Google Play.
+
 ## v0.7.2 (29 december 2026)
 Laptop 0.7.2, Chromebook 0.7.2, bord 0.7.1 en Android 0.7.0 (ongewijzigd)
 
