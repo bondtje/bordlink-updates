@@ -10,6 +10,9 @@ Laptop 0.7.2, Chromebook 0.7.2, bord 0.7.1 en Android 0.7.0 (ongewijzigd)
 **Laptop en Chromebook**
 - **Wat is er nieuw?** opent bovenaan, bij de nieuwste versie. Vroeger sprong het venster naar de oudste versie. De knop **Sluiten** blijft altijd in beeld.
 
+**Bord, toegevoegd op 30 december 2026**
+- Bord-app 0.7.1 is er nu ook als `.aab`, voor uitrol via beheerde Google Play. De `.apk` was daarvoor te groot. De app werkt hetzelfde, maar toont geen updatemelding: Google Play zorgt voor de updates.
+
 ## v0.7.1 (29 december 2026)
 Laptop 0.7.1, bord 0.7.1, Chromebook 0.7.1, Android 0.7.0 (ongewijzigd)
 
