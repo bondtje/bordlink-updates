@@ -27,6 +27,8 @@ BordLink is een testversie en voorlopig gratis. Door het te installeren, ga je a
 **Bord:** open het `.apk`-bestand op het bord, via de browser of een USB-stick. Android vraagt de eerste keer toestemming om apps uit deze bron te installeren.
 
 ## Gebruiken
+Een korte versie hiervan staat ook in de app op de laptop en de Chromebook: klik bovenaan op **Handleiding**.
+
 **1. Open BordLink op het bord.** Er verschijnt een code van 6 cijfers. Geef het bord één keer een naam met **Naam wijzigen**, bijvoorbeeld het lokaal.
 
 <img src="beelden/bord-wachten.jpg" width="640" alt="Wachtscherm op het bord met de naam Lokaal 12 en een code van 6 cijfers">
