@@ -9,6 +9,8 @@ BordLink toont het scherm en het geluid van een Windows-laptop of Chromebook op 
 ## Downloaden
 Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-updates/releases/latest). Wat er per versie veranderde, lees je in de [changelog](CHANGELOG.md).
 
+BordLink is een testversie en voorlopig gratis. Door het te installeren, ga je akkoord met de [gebruiksvoorwaarden](GEBRUIKSVOORWAARDEN.md).
+
 | Bestand | Waarvoor |
 |---|---|
 | `BordLink-laptop-x.y.z.exe` | Laptop met Windows 10 of 11 |
@@ -138,7 +140,7 @@ Voor borden met Google (EDLA) die je beheert via admin.google.com of een ander b
 Getest in een emulator, nog niet via Google Play zelf.
 
 ## Privacy
-Beeld, geluid en touch gaan versleuteld en rechtstreeks van de laptop naar het bord. Er is geen cloudserver. Voor de updatecontrole maken de apps verbinding met GitHub.
+Beeld, geluid en touch gaan versleuteld en rechtstreeks van de laptop naar het bord. Er is geen cloudserver. Voor de updatecontrole maken de laptop-app en de bord-app verbinding met GitHub. Meer daarover staat in de [gebruiksvoorwaarden](GEBRUIKSVOORWAARDEN.md#7-privacy).
 
 ## Voor de beheerder: een nieuwe versie uitbrengen
 1. Verhoog het versienummer en bouw de apps in het privéproject van BordLink. De volledige stappen staan in de README daar, onder **Updates**.
