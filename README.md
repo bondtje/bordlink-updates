@@ -14,6 +14,7 @@ Alles staat bij [de nieuwste release](https://github.com/bondtje/bordlink-update
 | `BordLink-laptop-x.y.z.exe` | Laptop met Windows 10 of 11 |
 | `BordLink-laptop-x.y.z.msi` | Dezelfde laptop-app, voor uitrol via Intune |
 | `BordLink-bord-x.y.z.apk` | Smartboard met Android 6 of hoger |
+| `BordLink-bord-google-play-x.y.z.aab` | Dezelfde bord-app, enkel voor uitrol via beheerde Google Play. Zie **Uitrollen met Google Play** |
 | `Bordlink-android-x.y.z.apk` | Android-tablet of gsm (prototype), **niet** voor een Chromebook |
 | Map `chromebook` | Extensie voor Chromebooks. Zie **Chromebooks** |
 | `latest.yml`, `.blockmap`, `bord.json` | Nodig voor de updatecontrole, niet zelf downloaden |
@@ -109,6 +110,7 @@ De apps kijken bij het starten en daarna om de zes uur. Een nieuwe versie staat 
 | Laptop | **Bijwerken** en daarna **Installeren** (beheerdersrechten nodig) |
 | Laptop beheerd met Intune (MSI) | De beheerder zet de nieuwe MSI in Intune. De app toont geen melding |
 | Bord | **Bijwerken** en daarna bevestigen in Android |
+| Bord beheerd met Google Play | De beheerder vervangt het bestand in Google Play. De app toont geen melding |
 
 De controle zit in de laptop-app vanaf 0.5.0 en in de bord-app vanaf 0.4.0. Oudere versies werk je één keer zelf bij.
 
@@ -122,12 +124,25 @@ Gebruik het `.msi`-bestand. Voeg het in Intune toe als **Line-of-business-app** 
 
 Begin met een kleine groep laptops. De MSI is getest op een gewone Windows 11-pc, nog niet via Intune zelf.
 
+## Uitrollen met Google Play
+Voor borden met Google (EDLA) die je beheert via admin.google.com of een ander beheersysteem. Gebruik het `.aab`-bestand: de `.apk` is te groot voor Google Play. Google maakt er per bord een app op maat van, zodat een bord ongeveer 100 MB downloadt in plaats van 182.
+
+1. Voeg in beheerde Google Play een **privé-app** toe en kies het `.aab`-bestand.
+2. Wacht tot de app klaar is, meestal binnen 10 minuten, en wijs ze toe aan de borden.
+
+- **Nieuwe versie:** bewerk dezelfde app en vervang het bestand.
+- **Staat de `.apk`-versie al op het bord**, verwijder die dan eerst. Beide samen op één bord werkt niet.
+- Een `.aab` kan je niet zelf op een bord openen. Gebruik voor USB of een download de `.apk`.
+- Google Play aanvaardt deze app maar bij één organisatie. Beheer je een andere school met een eigen Google-omgeving, vraag dan een eigen versie.
+
+Getest in een emulator, nog niet via Google Play zelf.
+
 ## Privacy
 Beeld, geluid en touch gaan versleuteld en rechtstreeks van de laptop naar het bord. Er is geen cloudserver. Voor de updatecontrole maken de apps verbinding met GitHub.
 
 ## Voor de beheerder: een nieuwe versie uitbrengen
 1. Verhoog het versienummer en bouw de apps in het privéproject van BordLink. De volledige stappen staan in de README daar, onder **Updates**.
-2. Zet **alle zeven** bestanden in één nieuwe release, ook als maar één app wijzigde. De apps kijken enkel naar de nieuwste release.
+2. Zet **alle acht** bestanden in één nieuwe release, ook als maar één app wijzigde. De apps kijken enkel naar de nieuwste release.
 3. Zet de release pas online als alle bestanden erin staan.
 4. Zet hier nooit broncode, sleutels of wachtwoorden.
 
