@@ -84,6 +84,8 @@ Zet het beleid op **Afgedwongen installeren**. Nieuwe versies komen vanzelf.
 
 **Beveiligde video of website:** kies tijdens het delen **Beveiligde video of website tonen**, plak de link en klik op **Open op het bord**. Het bord speelt de pagina zelf af.
 
+**Hapert een filmpje?** Laat het bord de link zelf afspelen, zoals hierboven. Kan dat niet, zet dan tijdens het delen **Vlot beeld (HD)** aan. Kleine tekst is dan minder scherp.
+
 <img src="beelden/chromebook-delen.jpg" width="420" alt="De extensie tijdens het delen, met Pauzeren, Stoppen en de geluidskeuze">
 
 ## Als iets niet lukt
