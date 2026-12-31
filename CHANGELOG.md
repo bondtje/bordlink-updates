@@ -4,6 +4,13 @@ Alle versies van BordLink, met de nieuwste bovenaan. Vanaf v0.7.0 volgen de apps
 
 Vanaf v0.5.0 staan de releases op [GitHub](https://github.com/bondtje/bordlink-updates/releases). De eerdere versies zijn niet als release uitgebracht.
 
+## v0.7.4 (31 december 2026)
+Chrome-extensie 0.7.4, laptop 0.7.3, bord 0.7.3 en Android 0.7.3 (ongewijzigd)
+
+**Chromebook**
+- Nieuwe keuze **Vlot beeld (HD)** tijdens het delen, voor een Chromebook die een filmpje niet kan volgen. Het beeld gaat dan in 720p in plaats van 1080p naar het bord. Wisselen kan zonder opnieuw te verbinden en de keuze blijft bewaard. Standaard staat ze uit.
+- De handleiding legt uit wat je doet als een filmpje hapert.
+
 ## v0.7.3 (30 december 2026)
 Laptop 0.7.3, bord 0.7.3, Chromebook 0.7.3, Android 0.7.3
 
